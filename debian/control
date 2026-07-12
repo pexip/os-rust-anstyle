@@ -1,0 +1,38 @@
+Source: rust-anstyle
+Section: rust
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.66.0) <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:
+ Alexander Kjäll <alexander.kjall@gmail.com>
+Standards-Version: 4.7.4
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/anstyle]
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/anstyle
+Homepage: https://github.com/rust-cli/anstyle.git
+X-Cargo-Crate: anstyle
+X-Cargo-Crate-Version: 1.0.14
+
+Package: librust-anstyle-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends}
+Provides:
+ librust-anstyle+default-dev (= ${binary:Version}),
+ librust-anstyle+std-dev (= ${binary:Version}),
+ librust-anstyle-1-dev (= ${binary:Version}),
+ librust-anstyle-1+default-dev (= ${binary:Version}),
+ librust-anstyle-1+std-dev (= ${binary:Version}),
+ librust-anstyle-1.0-dev (= ${binary:Version}),
+ librust-anstyle-1.0+default-dev (= ${binary:Version}),
+ librust-anstyle-1.0+std-dev (= ${binary:Version}),
+ librust-anstyle-1.0.14-dev (= ${binary:Version}),
+ librust-anstyle-1.0.14+default-dev (= ${binary:Version}),
+ librust-anstyle-1.0.14+std-dev (= ${binary:Version})
+Breaks:
+ rustc (<< 1.66.0~)
+Description: ANSI text styling - Rust source code
+ Source code for Debianized Rust crate "anstyle"
