@@ -5,8 +5,9 @@ Build-Depends: debhelper-compat (= 13),
 Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native (>= 1.66.0) <!nocheck>,
  libstd-rust-dev <!nocheck>
-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
-Uploaders:
+Maintainer: Pexip AS <packaging@pexip.com>
+XSBC-Pexip-Original-Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+XSBC-Pexip-Original-Uploaders:
  Alexander Kjäll <alexander.kjall@gmail.com>
 Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/anstyle]
@@ -14,6 +15,7 @@ Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/an
 Homepage: https://github.com/rust-cli/anstyle.git
 X-Cargo-Crate: anstyle
 X-Cargo-Crate-Version: 1.0.14
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: librust-anstyle-dev
 Architecture: any
